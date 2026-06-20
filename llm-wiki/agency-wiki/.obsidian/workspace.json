@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "80cabe3a5def68f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a3d4e9ac3a0f29c6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "118657cb103498f7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "17e039fdbc0dff63",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a3254458d85439e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8234a1c1e65ae3f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "4035e070aa099a9f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "b85ace3c445671f6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b10b3a8d814cac60",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a405a90855d0bca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c956f330beb03943",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "940e734c25fea847",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "2d1dd86629287781",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "df8cabc335341d71",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "fa3aad35d2351c1c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "118657cb103498f7",
+  "lastOpenFiles": [
+    "raw",
+    "wiki-testing/index.md",
+    "index.md",
+    "wiki-engineering/entities/agency-wiki-architect/agency-wiki-architect.md",
+    "wiki-science/entities/literature-review/literature-review.md",
+    "wiki-science/entities/literature-review/references/citation_styles.md",
+    "wiki-science/entities/literature-review/assets/review_template.md",
+    "wiki-paid-media/index.md",
+    "wiki-game-development/index.md",
+    "revert_links.py",
+    "fix_links.py",
+    "wiki-engineering/index.md",
+    "SCHEMA.md",
+    "wiki-finance/index.md",
+    "lint_links.py",
+    "wiki-specialized/index.md",
+    "wiki-specialized/entities/agency-code-reviewer/agency-code-reviewer.md",
+    "wiki-sales/index.md",
+    "entities/agency-account-strategist/agency-account-strategist.md",
+    "entities/agency-account-strategist",
+    "entities",
+    "populate_entities.py",
+    "wiki-testing/entities/agency-tool-evaluator/agency-tool-evaluator.md",
+    "wiki-testing/entities/agency-tool-evaluator",
+    "wiki-testing/entities/agency-test-results-analyzer/agency-test-results-analyzer.md",
+    "wiki-testing/entities/agency-test-results-analyzer",
+    "wiki-testing/entities/agency-reality-checker/agency-reality-checker.md",
+    "wiki-testing/entities/agency-reality-checker",
+    "wiki-testing/entities/agency-performance-benchmarker/agency-performance-benchmarker.md",
+    "wiki-testing/entities/agency-performance-benchmarker",
+    "wiki-testing/entities/agency-model-qa-specialist/agency-model-qa-specialist.md",
+    "wiki-testing/entities/agency-evidence-collector/agency-evidence-collector.md",
+    "wiki-specialized/entities/agency-recruitment-specialist/agency-recruitment-specialist.md",
+    "wiki-specialized/entities/agency-rapid-prototyper/agency-rapid-prototyper.md",
+    "wiki-specialized/entities/agency-programmatic-display-buyer/agency-programmatic-display-buyer.md",
+    "wiki-specialized/entities/agency-private-domain-operator/agency-private-domain-operator.md"
+  ]
+}

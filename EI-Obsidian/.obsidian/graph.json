@@ -1,0 +1,32 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#community",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "tag:#source",
+      "color": {
+        "a": 1,
+        "rgb": 14935011
+      }
+    },
+    {
+      "query": "tag:#node",
+      "color": {
+        "a": 1,
+        "rgb": 6591981
+      }
+    }
+  ]
+}
